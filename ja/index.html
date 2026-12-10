@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hanbyeol Viewer – Mac 用 HWP ビューア（HWP・HWPX を開く）</title>
-<meta name="description" content="Mac で HWP・HWPX を開ける無料の HWP ビューア。Hancom Office がなくても韓国のワープロ書類を開き、HWP を PDF に変換し、授業を録音して文字起こしし、書類を読み上げます。iPhone・iPad でも使えます。手書き・ノート・iCloud同期は App 内課金の Pro です。同期をオンにしない限り、書類はデバイスの外に出ません。">
+<meta name="description" content="Mac で HWP・HWPX を開ける無料の HWP ビューア。Hancom Office がなくても韓国のワープロ書類を開き、HWP を PDF に変換し、授業を録音して文字起こしし、書類を読み上げます。iPhone・iPad でも使えます。手書き・ノート・iCloud同期は App 内課金の Pro です。同期をオンにしない限り、書類と録音はデバイスの外に出ません。">
 <link rel="canonical" href="https://taebonglabs.com/hanbyeolviewer/ja/">
 <link rel="alternate" hreflang="ko" href="https://taebonglabs.com/hanbyeolviewer/">
 <link rel="alternate" hreflang="en" href="https://taebonglabs.com/hanbyeolviewer/en/">
@@ -17,7 +17,7 @@
 <meta property="og:locale" content="ja_JP">
 <meta property="og:site_name" content="Hanbyeol Viewer">
 <meta property="og:title" content="Hanbyeol Viewer – Mac 用 HWP ビューア">
-<meta property="og:description" content="Mac で HWP・HWPX を開き、PDF に変換し、授業を録音して文字起こしし、書類を読み上げます。基本機能は無料で、書類はすべて Mac の中で処理します。">
+<meta property="og:description" content="Mac・iPhone・iPad で HWP・HWPX を開き、PDF に変換し、授業を録音して文字起こしし、書類を読み上げます。基本機能は無料で、同期をオンにしない限り、書類と録音はデバイスの外に出ません。">
 <meta property="og:url" content="https://taebonglabs.com/hanbyeolviewer/ja/">
 <meta property="og:image" content="https://taebonglabs.com/hanbyeolviewer/img/en/01-library.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -27,7 +27,7 @@
   "@type": "SoftwareApplication",
   "name": "Hanbyeol Viewer",
   "alternateName": "한별뷰어",
-  "description": "Mac で韓国のワープロ書類（HWP・HWPX）、PDF、Word 書類、漫画を読み、読み上げ、翻訳し、授業の録音を文字起こしするビューア",
+  "description": "Mac・iPhone・iPad で韓国のワープロ書類（HWP・HWPX）、PDF、Word 書類、漫画を読み、読み上げ、翻訳し、授業の録音を文字起こしするビューア",
   "operatingSystem": "macOS 26 以降、iOS 26 以降、iPadOS 26 以降",
   "applicationCategory": "ProductivityApplication",
   "url": "https://taebonglabs.com/hanbyeolviewer/ja/",
@@ -40,8 +40,8 @@
     "priceCurrency": "JPY"
   },
   "author": {
-    "@type": "Person",
-    "name": "Taebong Kim"
+    "@type": "Organization",
+    "name": "Taebong Labs"
   }
 }
 </script>
@@ -63,7 +63,23 @@
       "name": "HWP ファイルを編集できますか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "いいえ。Hanbyeol Viewer は読むためのアプリで、書類を編集する機能はありません。内容を直す必要があるときは、Word（DOCX）として保存してほかのアプリで編集できます。このとき文字だけが入り、表やレイアウトは含まれません。"
+        "text": "いいえ。Hanbyeol Viewer は読むためのアプリで、書類を編集する機能はありません。ノート（Pro）は新しく書く文章です。内容を直す必要があるときは、Word（DOCX）として保存してほかのアプリで編集できます。このとき文字だけが入り、表やレイアウトは含まれません。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "HWP を PDF に変換するには？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "書類を開いて PDF として保存します。複数のファイルをまとめて変換することもできます。ファイルをインターネットにアップロードせず、デバイスの中で変換します。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "HWPX ファイルも開けますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "はい。HWP と HWPX のどちらも開けます。PDF、Word（DOCX・RTF、Mac は DOC も）、漫画（CBZ・CBR）も開けます。"
       }
     },
     {
@@ -84,6 +100,38 @@
     },
     {
       "@type": "Question",
+      "name": "Hancom Office がなくても HWP ファイルを見られますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "はい。Hanbyeol Viewer は Hancom Office なしで HWP・HWPX ファイルを開きます。無料で、Hancom Office を購入したりインストールしたりする必要はありません。ただし、表示と変換だけで、編集はできません。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Mac で HWP ファイルが開けないときは？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "macOS には HWP ファイルを開くアプリが入っていないためです。Hanbyeol Viewer をインストールしてから、ファイルを右クリックして「このアプリケーションで開く」→「Hanbyeol Viewer」を選んでください。パスワード付きや、DRM・配布用にロックされた書類は開けません。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "HWP ファイルを PDF にして課題として提出できますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "はい。書類を開いて PDF として保存します。複数の PDF を 1 つに結合することもできます。内容を書き込む課題の様式は Hanbyeol Viewer では編集できないので、Word（DOCX）として保存してほかのアプリで作成してください。このとき文字だけが入り、表やレイアウトは含まれません。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "PDF を翻訳できますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "読んでいる途中で選択した文の訳と単語の意味を表示します。書類全体を一度に翻訳することはしません。翻訳はデバイスの中で処理します。"
+      }
+    },
+    {
+      "@type": "Question",
       "name": "授業を録音して文字起こしできますか？",
       "acceptedAnswer": {
         "@type": "Answer",
@@ -95,7 +143,15 @@
       "name": "AI で書類を要約できますか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Apple Intelligence をオンにした Mac では、アシスタントがページや書類全体を要約し、質問に根拠になったページとともに答えます。処理は Mac の中で行い、書類をサーバに送りません。AI の回答は間違っていることがあるので、一緒に示されるページで確かめてください。"
+        "text": "Apple Intelligence をオンにした Mac・iPhone・iPad では、アシスタントがページや書類全体を要約し、質問に根拠になったページとともに答えます。処理はデバイス内のモデルで行い、書類をサーバに送りません。AI の回答は間違っていることがあるので、一緒に示されるページで確かめてください。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "PDF を読み上げる機能はありますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "はい。PDF と HWP 書類を音声で読み上げます。音声は韓国語に合わせてあるので、韓国語の書類に向いています。"
       }
     },
     {
@@ -155,6 +211,11 @@
   .duo figure { margin: 0; }
   .duo figure:first-child { flex: 0.687 1 0; } .duo figure:last-child { flex: 1.422 1 0; }
   .duo figcaption { text-align: center; font-size: 13px; color: var(--muted); margin-top: 8px; }
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 18px; }
+  #more .cards { grid-template-columns: repeat(2, 1fr); }
+  .card { background: var(--panel); border-radius: 12px; padding: 18px 20px; }
+  .card h3 { margin-top: 0; }
+  .card p { margin: 0; color: var(--muted); font-size: 16px; }
   .faq p { margin: 0; }
   .center { text-align: center; }
   footer { border-top: 1px solid var(--line); padding: 28px 0 48px; font-size: 14px; color: var(--muted); }
@@ -162,6 +223,8 @@
   @media (max-width: 760px) {
     .feature { grid-template-columns: 1fr; gap: 18px; }
     .feature.flip > div:first-child { order: 0; }
+    .cards { grid-template-columns: 1fr; }
+    #more .cards { grid-template-columns: 1fr; }
   }
 </style>
 </head>
@@ -205,14 +268,14 @@
     </div>
     <div>
       <ul>
-        <li>HWP・HWPX・PDF・Word（DOCX・DOC・RTF）を開く</li>
+        <li>HWP・HWPX・PDF・Word（DOCX・RTF、Mac は DOC も）を開く</li>
         <li>ライブラリ：最近の書類、お気に入り、書類フォルダが棚ごとに並び、どこまで読んだかを表示</li>
         <li>幅に合わせる、ページ全体、見開き表示、文字だけを大きく読むテキスト表示</li>
+        <li>ページの色：白・セピア・ダーク（図や写真は元の色のまま）</li>
         <li>目次（ない場合は見出しを探して自動作成）、ブックマーク、書類内検索</li>
         <li>ハイライト、下線、メモ</li>
         <li>メモ一覧：すべての書類のハイライト・下線・メモを一か所で探し、Markdown やテキストファイルに書き出し</li>
         <li>パスワード付きの PDF も、パスワードを入力して開く</li>
-        <li>アプリロック：アプリを開くときに Touch ID または Mac のログインパスワードで確認</li>
       </ul>
     </div>
   </div>
@@ -240,13 +303,13 @@
   <div class="feature flip">
     <div>
       <h2>Apple Intelligence アシスタント</h2>
-      <p>このページ、選択したテキスト、書類全体を要約し、書類について質問すると、根拠になったページとともに答えます。Mac の中で処理するので、書類がサーバに送られることはありません。</p>
+      <p>このページ、選択したテキスト、書類全体を要約し、書類について質問すると、根拠になったページとともに答えます。デバイス内のモデルで処理するので、書類がサーバに送られることはありません。</p>
       <ul>
         <li>このページ・選択したテキスト・書類全体を要約</li>
         <li>根拠になったページを示して回答</li>
         <li>やさしい言葉で、重要な用語、復習問題、書き直し</li>
         <li>回答は新しい書類として保存（元のファイルは変更しません）</li>
-        <li>Apple Intelligence をオンにした Mac で使えます</li>
+        <li>Apple Intelligence をオンにした Mac・iPhone・iPad で使えます</li>
       </ul>
     </div>
     <div><img class="shot" loading="lazy" src="../img/en/02-assistant.png" width="1440" height="900"
@@ -281,6 +344,7 @@
         <li>読み上げ：声 10 種類、速度調整（韓国語に合わせた音声）</li>
         <li>読んでいる文の表示：いま読んでいる文を書類の上に表示して追いかける</li>
         <li>スリープタイマー</li>
+        <li>自分の音楽ファイルを流しながら、PDF の電子書籍や漫画を読む</li>
         <li>テキストを選択して翻訳し、単語を単語帳に保存</li>
         <li>区切り読み：長い英語の文を意味のまとまりごとに区切って表示</li>
         <li>発音付きの復習カード、Anki 用に書き出し</li>
@@ -314,6 +378,79 @@
   </div>
 </section>
 
+<section id="students">
+  <h2>学生のみなさんへ：Hancom Office なしで課題・論文を読む</h2>
+  <p>教授が配った HWP ファイルが MacBook で開けなくても、Hancom Office を購入したりインストールしたりする必要はありません。受け取った資料を開き、PDF に変換して提出し、英語の論文はわからない文だけを翻訳しながら読めます。</p>
+  <div class="cards">
+    <div class="card">
+      <h3>Hancom Office なしで HWP を開く</h3>
+      <p>講義資料、お知らせ、過去問として受け取った HWP ファイルを MacBook ですぐに開けます。無料で、アカウントも必要ありません。</p>
+    </div>
+    <div class="card">
+      <h3>課題は PDF で提出</h3>
+      <p>HWP ファイルを PDF に変換し、複数の PDF を 1 つに結合します。ファイルを変換サイトにアップロードしません。</p>
+    </div>
+    <div class="card">
+      <h3>授業の録音と文字起こし</h3>
+      <p>授業を録音すると文字起こしし、そのとき見ていた講義資料のページも記録します。復習のときは文をクリックすると、その部分から聞き直せます。録音する前に、講師と学校の規則を確認してください。</p>
+    </div>
+    <div class="card">
+      <h3>論文・専門書の PDF を翻訳</h3>
+      <p>英語の論文を読んでいて、つまずいた文だけを選択すると、訳と単語の意味が表示されます。書類全体を一度に翻訳することはしません。</p>
+    </div>
+    <div class="card">
+      <h3>AI による要約と復習問題</h3>
+      <p>Apple Intelligence をオンにした Mac・iPhone・iPad では、アシスタントが講義資料を要約し、重要な用語と復習問題を作ります。回答に付いたページで内容を確かめられます。</p>
+    </div>
+    <div class="card">
+      <h3>PDF の読み上げ</h3>
+      <p>韓国語で書かれた講義資料や論文の PDF を音声で聞けます。音声は韓国語に合わせてあります。</p>
+    </div>
+    <div class="card">
+      <h3>PDF にハイライトとメモ</h3>
+      <p>大事なところにハイライトや下線を引き、メモを付けます。ブックマークと書類内検索で、試験範囲をすばやく探せます。</p>
+    </div>
+    <div class="card">
+      <h3>英語の単語帳</h3>
+      <p>知らない単語や文を単語帳に集めます。復習カードで覚えたり、意味を抜いた学習シートをプリントして自分で書いたり、Anki に書き出したりできます。</p>
+    </div>
+    <div class="card">
+      <h3>ライブラリで科目ごとに整理</h3>
+      <p>書類フォルダで資料を科目ごとに分け、お気に入りと最近の書類を棚からすぐに開けます。どこまで読んだかも表示されます。</p>
+    </div>
+  </div>
+</section>
+
+<section id="more">
+  <h2>そのほかの機能</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Finder で HWP をプレビュー</h3>
+      <p>Finder で HWP・HWPX ファイルを選んでスペースバーを押すと、開かずにプレビューできます。ファイルのアイコンにも最初のページが表示されます。</p>
+    </div>
+    <div class="card">
+      <h3>漫画ビューア</h3>
+      <p>CBZ・CBR・画像フォルダを、見開きや、ウェブトゥーンのような縦スクロールで読めます。</p>
+    </div>
+    <div class="card">
+      <h3>アプリロック</h3>
+      <p>アプリを開くときに Touch ID または Mac のログインパスワード（iPhone・iPad では Face ID・Touch ID・デバイスのパスコード）で確認します。書類とノートを 1 つずつロックでき、漫画・講義ノート・単語帳は「個別にロック」でロックできます。</p>
+    </div>
+    <div class="card">
+      <h3>プライバシー</h3>
+      <p>アカウントも広告もなく、情報を収集しません。変換・読み上げ・翻訳・文字起こし・要約・アシスタントは、すべてデバイスの中で処理します。iCloud同期（Pro）をオンにすると、単語帳・メモ・ノートなどの記録があなた自身の iCloud に保存され、書類ファイルと録音ファイルは別にオンにしたときだけアップロードされます。開発者は見ることができません。</p>
+    </div>
+    <div class="card">
+      <h3>画像を作る</h3>
+      <p>Image Playground で、ライブラリの表紙と単語帳の単語に画像を作って付けます。デバイスの中で作る画風だけを使います。</p>
+    </div>
+    <div class="card">
+      <h3>書類の名前を変更</h3>
+      <p>ライブラリで書類の名前をわかりやすく変えられます。元のファイルの名前はそのままです。</p>
+    </div>
+  </div>
+</section>
+
 <section id="faq" class="faq">
   <h2>よくある質問</h2>
 
@@ -321,7 +458,13 @@
   <p>Mac App Store で Hanbyeol Viewer を入手し、Finder で HWP ファイルを右クリックして「このアプリケーションで開く」→「Hanbyeol Viewer」を選びます。Hancom Office は必要ありません。</p>
 
   <h3>HWP ファイルを編集できますか？</h3>
-  <p>いいえ。Hanbyeol Viewer は読むためのアプリで、書類を編集する機能はありません。内容を直す必要があるときは、Word（DOCX）として保存してほかのアプリで編集できます。このとき文字だけが入り、表やレイアウトは含まれません。</p>
+  <p>いいえ。Hanbyeol Viewer は読むためのアプリで、書類を編集する機能はありません。ノート（Pro）は新しく書く文章です。内容を直す必要があるときは、Word（DOCX）として保存してほかのアプリで編集できます。このとき文字だけが入り、表やレイアウトは含まれません。</p>
+
+  <h3>HWP を PDF に変換するには？</h3>
+  <p>書類を開いて PDF として保存します。複数のファイルをまとめて変換することもできます。ファイルをインターネットにアップロードせず、デバイスの中で変換します。</p>
+
+  <h3>HWPX ファイルも開けますか？</h3>
+  <p>はい。HWP と HWPX のどちらも開けます。PDF、Word（DOCX・RTF、Mac は DOC も）、漫画（CBZ・CBR）も開けます。</p>
 
   <h3>無料ですか？</h3>
   <p>はい、無料で入手して使えます。手書き・ノート・iCloud同期は一度購入する App 内課金の Pro で、そのほかの機能はすべて無料です。広告もなく、アカウントを作る必要もありません。</p>
@@ -329,11 +472,26 @@
   <h3>開けないファイルはありますか？</h3>
   <p>パスワード付きの HWP 書類や、DRM・配布用にロックされた HWP 書類は開けません。パスワード付きの PDF は、パスワードを入力すれば開けます。</p>
 
+  <h3>Hancom Office がなくても HWP ファイルを見られますか？</h3>
+  <p>はい。Hanbyeol Viewer は Hancom Office なしで HWP・HWPX ファイルを開きます。無料で、Hancom Office を購入したりインストールしたりする必要はありません。ただし、表示と変換だけで、編集はできません。</p>
+
+  <h3>Mac で HWP ファイルが開けないときは？</h3>
+  <p>macOS には HWP ファイルを開くアプリが入っていないためです。Hanbyeol Viewer をインストールしてから、ファイルを右クリックして「このアプリケーションで開く」→「Hanbyeol Viewer」を選んでください。パスワード付きや、DRM・配布用にロックされた書類は開けません。</p>
+
+  <h3>HWP ファイルを PDF にして課題として提出できますか？</h3>
+  <p>はい。書類を開いて PDF として保存します。複数の PDF を 1 つに結合することもできます。内容を書き込む課題の様式は Hanbyeol Viewer では編集できないので、Word（DOCX）として保存してほかのアプリで作成してください。このとき文字だけが入り、表やレイアウトは含まれません。</p>
+
+  <h3>PDF を翻訳できますか？</h3>
+  <p>読んでいる途中で選択した文の訳と単語の意味を表示します。書類全体を一度に翻訳することはしません。翻訳はデバイスの中で処理します。</p>
+
   <h3>授業を録音して文字起こしできますか？</h3>
   <p>はい。書類の横の録音モードで録音すると、Mac の中で授業を文字起こしし、そのとき見ていたページも記録します。録音する前に、講師と学校の規則を確認してください。</p>
 
   <h3>AI で書類を要約できますか？</h3>
-  <p>Apple Intelligence をオンにした Mac では、アシスタントがページや書類全体を要約し、質問に根拠になったページとともに答えます。処理は Mac の中で行い、書類をサーバに送りません。AI の回答は間違っていることがあるので、一緒に示されるページで確かめてください。</p>
+  <p>Apple Intelligence をオンにした Mac・iPhone・iPad では、アシスタントがページや書類全体を要約し、質問に根拠になったページとともに答えます。処理はデバイス内のモデルで行い、書類をサーバに送りません。AI の回答は間違っていることがあるので、一緒に示されるページで確かめてください。</p>
+
+  <h3>PDF を読み上げる機能はありますか？</h3>
+  <p>はい。PDF と HWP 書類を音声で読み上げます。音声は韓国語に合わせてあるので、韓国語の書類に向いています。</p>
 
   <h3>動作環境は？</h3>
   <p>Mac は macOS 26 以降（Apple シリコン搭載の Mac）、iPhone・iPad は iOS 26・iPadOS 26 以降が必要です。</p>
@@ -341,9 +499,35 @@
   <h3>iPhone・iPad 版はありますか？</h3>
   <p>はい。バージョン 2.1 から iPhone と iPad でも使えます。Mac と同じアプリなので、同じ App Store のリンクから無料で入手できます。折りたたみ式の iPhone Duo では、閉じると 1 画面、開くと広い画面に合わせてレイアウトが変わり、読んでいたページはそのまま続きます。漫画は開くと見開きで表示します。</p>
 
+</section>
+
+<section id="notes">
+  <h2>知っておきたいこと</h2>
+  <ul class="notes">
+    <li>Mac は macOS 26 以降（Apple シリコン）、iPhone・iPad は iOS 26・iPadOS 26 以降が必要です。</li>
+    <li>開いた書類を編集する機能はありません。ノートは新しく書く文章です。</li>
+    <li>Word として保存すると、文字だけが入り、表やレイアウトは含まれません。</li>
+    <li>iCloud同期は、あなたの iCloud のストレージを使います。</li>
+    <li>読み上げの音声は韓国語に合わせてあります。</li>
+    <li>アシスタント、講義の要約、画像の作成は、Apple Intelligence をオンにした Mac・iPhone・iPad で使えます。</li>
+    <li>AI が作った内容は間違っていることがあります。回答に付いたページで確かめてください。</li>
+    <li>文字起こしは、デバイスが対応している言語で使えます。初めて使う言語では、音声モデルをダウンロードします。</li>
+    <li>授業を録音する前に、講師と学校の規則を確認してください。</li>
+    <li>アプリロックと書類・ノートのロックは、アプリの画面を隠すだけです。ファイル自体をロックしたり暗号化したりはしません。</li>
+    <li>パスワード付きPDF のパスワードを忘れると、取り戻せません。</li>
+    <li>Hancom Office がインストールされている Mac では、Finder のプレビューに Hancom Office のプレビューが表示されます。</li>
+    <li>欧州連合（EU）の 27 か国と中国本土の App Store では入手できません。</li>
+    <li>表示言語：韓国語、英語、日本語、中国語（簡体字）、スペイン語</li>
+  </ul>
   <p class="center" style="margin-top:32px">
     <a class="cta" href="https://apps.apple.com/jp/app/id6832940512">App Store で無料で入手</a>
   </p>
+</section>
+
+<section id="privacy">
+  <h2>プライバシーポリシー</h2>
+  <p>Hanbyeol Viewer は、利用者の個人情報を収集しません。アカウントを作らず、利用履歴やデバイスの情報を集めず、広告や分析ツールも入れていません。開いた書類、ブックマーク・メモ・単語帳、講義の録音と文字起こし、ノートは、デバイスの中のアプリ専用フォルダに保存します。iCloud同期（Pro）をオンにしない限り、デバイスの外には出ません。オンにすると、単語帳・メモ・ノートなどの記録があなた自身の iCloud に保存され、書類ファイルと録音ファイルは別にオンにしたときだけアップロードされます。開発者は見ることができません。</p>
+  <p><a href="../privacy.html">プライバシーポリシーの全文を見る（韓国語・英語）</a></p>
 </section>
 </main>
 

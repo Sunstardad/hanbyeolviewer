@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hanbyeol Viewer – HWP Viewer for Mac (Open HWP &amp; HWPX)</title>
-<meta name="description" content="A free HWP viewer for Mac. Open HWP and HWPX files on macOS without Hancom Office, convert HWP to PDF, record and transcribe classes, and listen to documents read aloud. Also on iPhone and iPad. Handwriting, Notes and iCloud Sync come with the optional Pro In-App Purchase. Nothing leaves your device unless you turn on sync.">
+<meta name="description" content="A free HWP viewer for Mac. Open HWP and HWPX files on macOS without Hancom Office, convert HWP to PDF, record and transcribe classes, and listen to documents read aloud. Also on iPhone and iPad. Handwriting, Notes and iCloud Sync come with the optional Pro In-App Purchase. Your documents and recordings stay on your device unless you turn on sync.">
 <link rel="canonical" href="https://taebonglabs.com/hanbyeolviewer/en/">
 <link rel="alternate" hreflang="ko" href="https://taebonglabs.com/hanbyeolviewer/">
 <link rel="alternate" hreflang="en" href="https://taebonglabs.com/hanbyeolviewer/en/">
@@ -17,7 +17,7 @@
 <meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="Hanbyeol Viewer">
 <meta property="og:title" content="Hanbyeol Viewer – HWP Viewer for Mac">
-<meta property="og:description" content="Open HWP and HWPX files on a Mac, convert them to PDF, record and transcribe classes, and listen to documents read aloud. Free, with optional Pro, and nothing leaves your device unless you turn on sync.">
+<meta property="og:description" content="Open HWP and HWPX files on a Mac, convert them to PDF, record and transcribe classes, and listen to documents read aloud. Free, with optional Pro. Your documents and recordings stay on your device unless you turn on sync.">
 <meta property="og:url" content="https://taebonglabs.com/hanbyeolviewer/en/">
 <meta property="og:image" content="https://taebonglabs.com/hanbyeolviewer/img/en/01-library.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -27,7 +27,7 @@
   "@type": "SoftwareApplication",
   "name": "Hanbyeol Viewer",
   "alternateName": "한별뷰어",
-  "description": "A Mac viewer for HWP and HWPX (Korean word processor) documents, PDF, Word files and comics, with read aloud, translation and lecture transcription.",
+  "description": "A viewer for Mac, iPhone and iPad for HWP and HWPX (Korean word processor) documents, PDF, Word files and comics, with read aloud, translation and lecture transcription.",
   "operatingSystem": "macOS 26 or later, iOS 26 or later, iPadOS 26 or later",
   "applicationCategory": "ProductivityApplication",
   "url": "https://taebonglabs.com/hanbyeolviewer/en/",
@@ -35,7 +35,7 @@
   "image": "https://taebonglabs.com/hanbyeolviewer/img/icon.png",
   "screenshot": "https://taebonglabs.com/hanbyeolviewer/img/en/01-library.png",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-  "author": { "@type": "Person", "name": "Taebong Kim" }
+  "author": { "@type": "Organization", "name": "Taebong Labs" }
 }
 </script>
 <style>
@@ -76,6 +76,11 @@
   .duo figure { margin: 0; }
   .duo figure:first-child { flex: 0.687 1 0; } .duo figure:last-child { flex: 1.422 1 0; }
   .duo figcaption { text-align: center; font-size: 13px; color: var(--muted); margin-top: 8px; }
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 18px; }
+  #more .cards { grid-template-columns: repeat(2, 1fr); }
+  .card { background: var(--panel); border-radius: 12px; padding: 18px 20px; }
+  .card h3 { margin-top: 0; }
+  .card p { margin: 0; color: var(--muted); font-size: 16px; }
   .faq p { margin: 0; }
   .center { text-align: center; }
   footer { border-top: 1px solid var(--line); padding: 28px 0 48px; font-size: 14px; color: var(--muted); }
@@ -83,6 +88,8 @@
   @media (max-width: 760px) {
     .feature { grid-template-columns: 1fr; gap: 18px; }
     .feature.flip > div:first-child { order: 0; }
+    .cards { grid-template-columns: 1fr; }
+    #more .cards { grid-template-columns: 1fr; }
   }
 </style>
 </head>
@@ -126,14 +133,14 @@
     </div>
     <div>
       <ul>
-        <li>Opens HWP, HWPX, PDF and Word (DOCX, DOC, RTF)</li>
+        <li>Opens HWP, HWPX, PDF and Word (DOCX and RTF; DOC on the Mac)</li>
         <li>Library: shelves for recent documents, Favorites and your collections, showing how far you have read</li>
         <li>Fit width, full page, two-page view, and a text-only reading mode</li>
+        <li>Page Color: White, Sepia or Dark (pictures and photos keep their own colors)</li>
         <li>Table of contents (built from headings when the file has none), bookmarks and search</li>
-        <li>Highlights, underlines and notes</li>
-        <li>All Notes: find the highlights, underlines and notes from every document in one place, and export them as Markdown or text</li>
+        <li>Highlights, underlines and annotations</li>
+        <li>All Annotations: find the highlights, underlines and annotations from every document in one place, and export them as Markdown or text</li>
         <li>Opens password-protected PDFs when you enter the password</li>
-        <li>App Lock: ask for Touch ID or your Mac login password when the app opens</li>
       </ul>
     </div>
   </div>
@@ -161,13 +168,13 @@
   <div class="feature flip">
     <div>
       <h2>Apple Intelligence assistant</h2>
-      <p>Summarize this page, a selection or the whole document, and ask questions to get answers with the pages they came from. It runs on your Mac, so documents are not sent to a server.</p>
+      <p>Summarize this page, a selection or the whole document, and ask questions to get answers with the pages they came from. It uses the on-device model, so documents are not sent to a server.</p>
       <ul>
         <li>Summaries of this page, a selection or the whole document</li>
         <li>Answers that show the pages they came from</li>
         <li>Plain Words, Key Terms, Review Quiz and Rewrite</li>
         <li>Save an answer as a new document; the original file is not changed</li>
-        <li>Needs a Mac with Apple Intelligence turned on</li>
+        <li>Works on a Mac, iPhone or iPad with Apple Intelligence turned on</li>
       </ul>
     </div>
     <div><img class="shot" loading="lazy" src="../img/en/02-assistant.png" width="1440" height="900"
@@ -202,6 +209,7 @@
         <li>Read aloud with 10 voices and adjustable speed (tuned for Korean)</li>
         <li>Follow along: the sentence being read is highlighted on the page</li>
         <li>Sleep timer</li>
+        <li>Play your own music files while you read a PDF ebook or comics</li>
         <li>Select text to translate it and save words to a wordbook</li>
         <li>Sense groups: long English sentences split into meaningful chunks</li>
         <li>Review cards with pronunciation, and export for Anki</li>
@@ -219,7 +227,7 @@
   <div class="feature">
     <div>
       <h2>Pro: Handwriting, Notes and iCloud Sync</h2>
-      <p>From version 2.2, Handwriting, Notes and iCloud Sync are Pro, a one-time In-App Purchase, not a subscription. Buy once to use it on your Mac, iPhone and iPad with the same Apple Account, and share it through Family Sharing. Everything else stays free, and without Pro the handwriting and notes you already made can still be viewed and saved as files.</p>
+      <p>From version 2.2, Handwriting, Notes and iCloud Sync are Pro, a one-time In-App Purchase, not a subscription. Buy once to use it on your Mac, iPhone and iPad with the same Apple Account, and share it through Family Sharing. Everything else stays free, and without Pro the handwriting and Notes you already made can still be viewed and saved as files.</p>
     </div>
     <div>
       <ul>
@@ -227,10 +235,83 @@
         <li>On the Mac, handwriting written on iPhone or iPad shows on the page (you don't write by hand on the Mac)</li>
         <li>Notes: write a New Note with photos, stickers and recordings; place photos left, center or right</li>
         <li>Save notes as HWPX, Word (DOCX), PDF, text or Markdown</li>
-        <li>iCloud Sync: your Wordbook, highlights, underlines and their notes, reading places and bookmarks, Library organization, handwriting, Notes and Lecture Notes across your Mac, iPhone and iPad on the same Apple Account</li>
+        <li>iCloud Sync: your Wordbook, highlights, underlines and annotations, reading places and bookmarks, Library organization, handwriting, Notes and Lecture Notes across your Mac, iPhone and iPad on the same Apple Account</li>
         <li>Document files and recordings sync only if you turn on Sync Document Files Too and Sync Recordings Too (off at first)</li>
         <li>Your data is kept in your own iCloud, which the developer cannot see</li>
       </ul>
+    </div>
+  </div>
+</section>
+
+<section id="students">
+  <h2>For students: class files without Hancom Office</h2>
+  <p>When an HWP file from your professor won't open on your MacBook, you don't need to buy or install Hancom Office. Open the materials you get, turn them into PDF to hand in, and read English papers translating only the sentences you don't understand.</p>
+  <div class="cards">
+    <div class="card">
+      <h3>Open HWP without Hangul</h3>
+      <p>Open HWP files you get as lecture materials, notices or past exams right on your MacBook. It's free and needs no account.</p>
+    </div>
+    <div class="card">
+      <h3>Hand in assignments as PDF</h3>
+      <p>Turn HWP files into PDF and merge several PDFs into one. Files are not uploaded to a conversion website.</p>
+    </div>
+    <div class="card">
+      <h3>Record and transcribe classes</h3>
+      <p>Record a class and it is transcribed, together with the page of the lecture material you were on. When you review, click a sentence to hear it again from there. Please check your instructor's and school's rules before recording.</p>
+    </div>
+    <div class="card">
+      <h3>Translate papers and textbooks</h3>
+      <p>Reading an English paper, select only the sentence you're stuck on to see its translation and word meanings. It does not translate a whole document at once.</p>
+    </div>
+    <div class="card">
+      <h3>AI summaries and review quizzes</h3>
+      <p>On a Mac, iPhone or iPad with Apple Intelligence turned on, the Assistant summarizes lecture materials and makes Key Terms and a Review Quiz. You can check the content on the pages shown with each answer.</p>
+    </div>
+    <div class="card">
+      <h3>Listen to PDFs</h3>
+      <p>Listen to lecture materials and paper PDFs written in Korean. The voices are tuned for Korean.</p>
+    </div>
+    <div class="card">
+      <h3>Highlight and annotate PDFs</h3>
+      <p>Highlight and underline what matters and add annotations. Find exam topics quickly with bookmarks and search.</p>
+    </div>
+    <div class="card">
+      <h3>A Wordbook for English</h3>
+      <p>Collect words and sentences you don't know in the Wordbook. Learn them with review cards, print a study sheet with the meanings left out to write them yourself, or export them to Anki.</p>
+    </div>
+    <div class="card">
+      <h3>Sort the Library by subject</h3>
+      <p>Sort materials by subject into collections, and open Favorites and recent documents right from the shelves. You can see how far you have read.</p>
+    </div>
+  </div>
+</section>
+
+<section id="more">
+  <h2>More features</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>HWP previews in Finder</h3>
+      <p>In Finder, select an HWP or HWPX file and press the Space bar to preview it without opening it; file icons show the first page too.</p>
+    </div>
+    <div class="card">
+      <h3>Comics viewer</h3>
+      <p>Read CBZ and CBR files and image folders as a two-page spread or scrolling down like a webtoon.</p>
+    </div>
+    <div class="card">
+      <h3>App Lock</h3>
+      <p>Asks for Touch ID or your Mac login password when the app opens (Face ID, Touch ID or the device passcode on iPhone and iPad). You can lock single documents and Notes, and lock Comics, Lecture Notes and Wordbook with Lock Separately.</p>
+    </div>
+    <div class="card">
+      <h3>Privacy</h3>
+      <p>No account, no ads, and no data collected. Conversion, Read Aloud, translation, transcription, summaries and the Assistant all run on your device. If you turn on iCloud Sync (Pro), records such as your Wordbook, annotations and Notes are kept in your own iCloud, and document files and recordings are uploaded only if you turn them on separately. The developer cannot see them.</p>
+    </div>
+    <div class="card">
+      <h3>Make pictures</h3>
+      <p>Use Image Playground to make pictures for Library covers and Wordbook words. Only styles made on the device are used.</p>
+    </div>
+    <div class="card">
+      <h3>Rename documents</h3>
+      <p>Give documents names that are easier to recognize in the Library. The original file keeps its own name.</p>
     </div>
   </div>
 </section>
@@ -242,7 +323,13 @@
   <p>Get Hanbyeol Viewer from the Mac App Store, then right-click the HWP file in Finder and choose Open With → Hanbyeol Viewer. You do not need Hancom Office.</p>
 
   <h3>Can I edit an HWP file?</h3>
-  <p>No. Hanbyeol Viewer is a reader and has no editing. If you need to change the text, save the document as Word (DOCX) and edit it in another app; only the text is kept, without tables and layout.</p>
+  <p>No. Hanbyeol Viewer is a reader and has no editing. Notes (Pro) are for writing new text. If you need to change the text, save the document as Word (DOCX) and edit it in another app; only the text is kept, without tables and layout.</p>
+
+  <h3>How do I convert HWP to PDF?</h3>
+  <p>Open the document and save it as PDF. You can also convert many files at once. Files are converted on your device, not uploaded to the internet.</p>
+
+  <h3>Does it open HWPX files?</h3>
+  <p>Yes. It opens both HWP and HWPX, as well as PDF, Word (DOCX and RTF; DOC on the Mac) and comics (CBZ, CBR).</p>
 
   <h3>Is it free?</h3>
   <p>Yes, it is free to download and use. Handwriting, Notes and iCloud Sync are part of Pro, a one-time In-App Purchase; everything else is free. There are no ads and no account.</p>
@@ -250,11 +337,26 @@
   <h3>Which files cannot be opened?</h3>
   <p>Password-protected, DRM-locked or distribution-locked HWP documents. Password-protected PDFs open once you enter the password.</p>
 
+  <h3>Can I view HWP files without Hancom Office?</h3>
+  <p>Yes. Hanbyeol Viewer opens HWP and HWPX files without Hancom Office. It is free, and you don't need to buy or install Hancom Office. It views and converts only; it does not edit.</p>
+
+  <h3>What if an HWP file won't open on my Mac?</h3>
+  <p>macOS has no app that opens HWP files. Install Hanbyeol Viewer, then right-click the file and choose Open With → Hanbyeol Viewer. Password-protected, DRM-locked or distribution-locked documents do not open.</p>
+
+  <h3>Can I turn an HWP file into a PDF to hand in?</h3>
+  <p>Yes. Open the document and save it as PDF. You can also merge several PDFs into one. Forms you have to fill in can't be edited in Hanbyeol Viewer; save them as Word (DOCX) and fill them in with another app. Only the text is kept, without tables and layout.</p>
+
+  <h3>Does it translate PDFs?</h3>
+  <p>It shows the translation of the sentence you select and the meanings of its words. It does not translate a whole document at once. Translation runs on your device.</p>
+
   <h3>Can it record and transcribe a class?</h3>
   <p>Yes. Record in Recording Mode beside your document and the class is transcribed on your Mac, with the page you were on. Please check your instructor's and school's rules before recording.</p>
 
   <h3>Can it summarize documents with AI?</h3>
-  <p>On a Mac with Apple Intelligence turned on, the assistant summarizes a page or the whole document and answers questions with the pages it used. It runs on your Mac and documents are not sent to a server. AI answers can be wrong; check the pages shown with them.</p>
+  <p>On a Mac, iPhone or iPad with Apple Intelligence turned on, the assistant summarizes a page or the whole document and answers questions with the pages it used. It uses the on-device model, so documents are not sent to a server. AI answers can be wrong; check the pages shown with them.</p>
+
+  <h3>Can it read PDFs aloud?</h3>
+  <p>Yes. It reads PDFs and HWP documents aloud. The voices are tuned for Korean, so they suit documents written in Korean.</p>
 
   <h3>What does it need?</h3>
   <p>macOS 26 or later on an Apple silicon Mac, or iOS 26 or iPadOS 26 or later on iPhone and iPad.</p>
@@ -262,9 +364,35 @@
   <h3>Is there an iPhone or iPad version?</h3>
   <p>Yes. From version 2.1 it runs on iPhone and iPad too. It is the same app as on the Mac, so the same App Store link gets it for free. On the foldable iPhone Duo the layout follows the screen: one page when folded, a wider view when unfolded, and you keep your place in between. Comics show two pages side by side when unfolded.</p>
 
+</section>
+
+<section id="notes">
+  <h2>Good to know</h2>
+  <ul class="notes">
+    <li>A Mac needs macOS 26 or later (Apple silicon); iPhone and iPad need iOS 26 or iPadOS 26 or later.</li>
+    <li>There is no editing for the documents you open. Notes are for writing new text.</li>
+    <li>Saving as Word keeps only the text, without tables and layout.</li>
+    <li>iCloud Sync uses your own iCloud storage.</li>
+    <li>The Read Aloud voices are tuned for Korean.</li>
+    <li>The Assistant, lecture summaries and making pictures work on a Mac, iPhone or iPad with Apple Intelligence turned on.</li>
+    <li>AI answers can be wrong. Check the pages shown with them.</li>
+    <li>Transcription works in the languages your device supports. The first time you use a language, its speech model is downloaded.</li>
+    <li>Please check your instructor's and school's rules before recording a class.</li>
+    <li>App Lock and locking documents and Notes only cover the app's screens. They do not lock or encrypt the files themselves.</li>
+    <li>If you forget the password of a password PDF, it cannot be recovered.</li>
+    <li>On a Mac with Hancom Office installed, Finder shows Hancom Office's preview instead.</li>
+    <li>Not available on the App Store in the 27 countries of the European Union (EU) or in mainland China.</li>
+    <li>Screen languages: Korean, English, Japanese, Chinese (Simplified) and Spanish</li>
+  </ul>
   <p class="center" style="margin-top:32px">
     <a class="cta" href="https://apps.apple.com/app/id6832940512">Get it free on the App Store</a>
   </p>
+</section>
+
+<section id="privacy">
+  <h2>Privacy</h2>
+  <p>Hanbyeol Viewer does not collect your personal information. There is no account, it does not gather usage history or device information, and it has no ads or analytics. The documents you open, your bookmarks, annotations and Wordbook, lecture recordings and transcripts, and Notes are kept in the app's own folder on your device. They do not leave your device unless you turn on iCloud Sync (Pro). If you turn it on, records such as your Wordbook, annotations and Notes are kept in your own iCloud, and document files and recordings are uploaded only if you turn them on separately. The developer cannot see them.</p>
+  <p><a href="../privacy.html">Read the full Privacy Policy (Korean · English)</a></p>
 </section>
 </main>
 

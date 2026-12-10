@@ -31,7 +31,7 @@
   "@type": "SoftwareApplication",
   "name": "한별뷰어",
   "alternateName": "Hanbyeol Viewer",
-  "description": "맥에서 한글(HWP·HWPX), PDF, 워드 문서와 만화 파일을 읽고, 소리로 듣고, 번역하고, 수업을 녹음해 받아 적는 뷰어",
+  "description": "Mac·아이폰·아이패드에서 한글(HWP·HWPX), PDF, 워드 문서와 만화 파일을 읽고, 소리로 듣고, 번역하고, 수업을 녹음해 받아 적는 뷰어",
   "operatingSystem": "macOS 26 이상, iOS 26 이상, iPadOS 26 이상",
   "applicationCategory": "ProductivityApplication",
   "inLanguage": ["ko", "en", "ja", "zh-Hans", "es"],
@@ -40,7 +40,7 @@
   "image": "https://taebonglabs.com/hanbyeolviewer/img/icon.png",
   "screenshot": "https://taebonglabs.com/hanbyeolviewer/img/01-library.png",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
-  "author": { "@type": "Person", "name": "Taebong Kim" }
+  "author": { "@type": "Organization", "name": "Taebong Labs" }
 }
 </script>
 <script type="application/ld+json">
@@ -55,7 +55,7 @@
     { "@type": "Question", "name": "HWP를 PDF로 변환하려면 어떻게 하나요?",
       "acceptedAnswer": { "@type": "Answer", "text": "문서를 연 뒤 PDF로 저장하면 됩니다. 여러 파일을 한꺼번에 바꿀 수도 있습니다. 파일을 인터넷에 올리지 않고 Mac 안에서 변환합니다." } },
     { "@type": "Question", "name": "HWPX 파일도 열리나요?",
-      "acceptedAnswer": { "@type": "Answer", "text": "네. HWP와 HWPX를 모두 엽니다. PDF와 워드(DOCX·DOC·RTF), 만화(CBZ·CBR)도 엽니다." } },
+      "acceptedAnswer": { "@type": "Answer", "text": "네. HWP와 HWPX를 모두 엽니다. PDF와 워드(DOCX·RTF, Mac은 DOC도), 만화(CBZ·CBR)도 엽니다." } },
     { "@type": "Question", "name": "무료인가요?",
       "acceptedAnswer": { "@type": "Answer", "text": "네, 무료로 받아 씁니다. 손글씨·노트·iCloud 동기화는 한 번 구입하는 앱 안 구입(Pro)이고, 그 밖의 기능은 모두 무료입니다. 광고도 없고 계정을 만들 필요도 없습니다." } },
     { "@type": "Question", "name": "아이폰이나 아이패드에서도 쓸 수 있나요?",
@@ -73,7 +73,7 @@
     { "@type": "Question", "name": "수업을 녹음해 받아 적을 수 있나요?",
       "acceptedAnswer": { "@type": "Answer", "text": "네. 문서 옆 녹음 모드에서 수업을 녹음하면 Mac 안에서 문장으로 받아 적고, 그때 보던 쪽도 함께 기록합니다. 강의 노트에서 문장을 누르면 그 부분부터 다시 듣습니다. 녹음하기 전에 강사와 학교의 규칙을 확인해 주세요." } },
     { "@type": "Question", "name": "AI로 문서를 요약할 수 있나요?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Apple Intelligence를 켠 Mac에서는 도우미가 지금 쪽이나 문서 전체를 요약하고, 문서에 대해 물은 것에 근거가 된 쪽과 함께 답합니다. Mac 안의 모델로 처리해 문서를 서버로 보내지 않습니다. AI가 만든 내용은 틀릴 수 있으니 답에 붙은 쪽에서 확인해 주세요." } },
+      "acceptedAnswer": { "@type": "Answer", "text": "Apple Intelligence를 켠 Mac·아이폰·아이패드에서는 도우미가 지금 쪽이나 문서 전체를 요약하고, 문서에 대해 물은 것에 근거가 된 쪽과 함께 답합니다. 기기 안의 모델로 처리해 문서를 서버로 보내지 않습니다. AI가 만든 내용은 틀릴 수 있으니 답에 붙은 쪽에서 확인해 주세요." } },
     { "@type": "Question", "name": "PDF를 읽어주는 기능이 있나요?",
       "acceptedAnswer": { "@type": "Answer", "text": "네. PDF와 한글 문서를 소리로 읽어 줍니다. 음성은 한국어에 맞춰져 있어 한글로 된 문서에 알맞습니다." } }
   ]
@@ -177,9 +177,10 @@
     </div>
     <div>
       <ul>
-        <li>HWP · HWPX · PDF · 워드(DOCX · DOC · RTF) 열기</li>
+        <li>HWP · HWPX · PDF · 워드(DOCX · RTF, Mac은 DOC도) 열기</li>
         <li>서재: 최근 문서·즐겨찾기·문서함이 선반별로 놓이고, 어디까지 읽었는지 표시</li>
         <li>너비 맞춤, 페이지 전체, 두 쪽 보기, 글자만 크게 읽는 텍스트 읽기</li>
+        <li>쪽 색: 흰색 · 세피아 · 어둡게(그림과 사진은 원래 색으로)</li>
         <li>목차(없으면 편·장·절·조 제목을 찾아 자동으로 만듦), 책갈피, 문서 안 검색</li>
         <li>형광펜, 밑줄, 메모</li>
         <li>메모 모아보기: 모든 문서의 형광펜·밑줄·메모를 한곳에서 찾고 Markdown·텍스트 파일로 내보내기</li>
@@ -211,13 +212,13 @@
   <div class="feature flip">
     <div>
       <h2>Apple Intelligence 도우미: 요약과 질문</h2>
-      <p>지금 쪽, 고른 글, 문서 전체를 요약하고, 문서에 대해 물은 것에 근거가 된 쪽과 함께 답합니다. Mac 안의 모델로 처리하므로 문서가 서버로 가지 않습니다.</p>
+      <p>지금 쪽, 고른 글, 문서 전체를 요약하고, 문서에 대해 물은 것에 근거가 된 쪽과 함께 답합니다. 기기 안의 모델로 처리하므로 문서가 서버로 가지 않습니다.</p>
       <ul>
         <li>지금 쪽 · 고른 글 · 문서 전체 요약</li>
         <li>질문하면 근거가 된 쪽과 함께 답함</li>
         <li>쉬운 말로, 핵심 용어, 복습 문제, 고쳐 쓰기</li>
         <li>답은 새 문서로 저장(원본 파일은 고치지 않음)</li>
-        <li>Apple Intelligence를 켠 Mac에서 쓸 수 있습니다</li>
+        <li>Apple Intelligence를 켠 Mac·아이폰·아이패드에서 쓸 수 있습니다</li>
       </ul>
     </div>
     <div><img class="shot" loading="lazy" src="img/02-assistant.png" width="1440" height="900"
@@ -338,7 +339,7 @@
     </div>
     <div class="card">
       <h3>AI 요약과 복습 문제</h3>
-      <p>Apple Intelligence를 켠 Mac에서는 도우미가 강의 자료를 요약하고 핵심 용어와 복습 문제를 만듭니다. 답에 붙은 쪽에서 내용을 확인할 수 있습니다.</p>
+      <p>Apple Intelligence를 켠 Mac·아이폰·아이패드에서는 도우미가 강의 자료를 요약하고 핵심 용어와 복습 문제를 만듭니다. 답에 붙은 쪽에서 내용을 확인할 수 있습니다.</p>
     </div>
     <div class="card">
       <h3>PDF 읽어주기</h3>
@@ -372,11 +373,11 @@
     </div>
     <div class="card">
       <h3>앱 잠금</h3>
-      <p>앱을 열 때 Touch ID나 Mac 로그인 암호로 확인합니다. 문서 위쪽의 자물쇠 버튼으로 바로 잠글 수 있습니다.</p>
+      <p>앱을 열 때 Touch ID나 Mac 로그인 암호(아이폰·아이패드는 Face ID·Touch ID·기기 암호)로 확인합니다. 문서와 노트를 하나씩 잠그고, 만화·강의 노트·단어장은 ‘따로 잠그기’로 잠글 수 있습니다.</p>
     </div>
     <div class="card">
       <h3>개인정보</h3>
-      <p>계정도 광고도 없고, 수집하는 정보가 없습니다. 변환·읽어주기·번역·받아쓰기·요약·도우미 모두 기기 안에서 처리합니다. iCloud 동기화(Pro)를 켜면 고른 자료만 내 iCloud에 저장됩니다.</p>
+      <p>계정도 광고도 없고, 수집하는 정보가 없습니다. 변환·읽어주기·번역·받아쓰기·요약·도우미 모두 기기 안에서 처리합니다. iCloud 동기화(Pro)를 켜면 단어장·메모·노트 같은 기록이 사용자 자신의 iCloud에 저장되고, 문서 파일과 녹음 파일은 따로 켠 경우에만 올라갑니다. 개발자는 볼 수 없습니다.</p>
     </div>
     <div class="card">
       <h3>그림 만들기</h3>
@@ -402,7 +403,7 @@
   <p>문서를 연 뒤 PDF로 저장하면 됩니다. 여러 파일을 한꺼번에 바꿀 수도 있습니다. 파일을 인터넷에 올리지 않고 Mac 안에서 변환합니다.</p>
 
   <h3>HWPX 파일도 열리나요?</h3>
-  <p>네. HWP와 HWPX를 모두 엽니다. PDF와 워드(DOCX·DOC·RTF), 만화(CBZ·CBR)도 엽니다.</p>
+  <p>네. HWP와 HWPX를 모두 엽니다. PDF와 워드(DOCX·RTF, Mac은 DOC도), 만화(CBZ·CBR)도 엽니다.</p>
 
   <h3>무료인가요?</h3>
   <p>네, 무료로 받아 씁니다. 손글씨·노트·iCloud 동기화는 한 번 구입하는 앱 안 구입(Pro)이고, 그 밖의 기능은 모두 무료입니다. 광고도 없고 계정을 만들 필요도 없습니다.</p>
@@ -429,7 +430,7 @@
   <p>네. 문서 옆 녹음 모드에서 수업을 녹음하면 Mac 안에서 문장으로 받아 적고, 그때 보던 쪽도 함께 기록합니다. 강의 노트에서 문장을 누르면 그 부분부터 다시 듣습니다. 녹음하기 전에 강사와 학교의 규칙을 확인해 주세요.</p>
 
   <h3>AI로 문서를 요약할 수 있나요?</h3>
-  <p>Apple Intelligence를 켠 Mac에서는 도우미가 지금 쪽이나 문서 전체를 요약하고, 문서에 대해 물은 것에 근거가 된 쪽과 함께 답합니다. Mac 안의 모델로 처리해 문서를 서버로 보내지 않습니다. AI가 만든 내용은 틀릴 수 있으니 답에 붙은 쪽에서 확인해 주세요.</p>
+  <p>Apple Intelligence를 켠 Mac·아이폰·아이패드에서는 도우미가 지금 쪽이나 문서 전체를 요약하고, 문서에 대해 물은 것에 근거가 된 쪽과 함께 답합니다. 기기 안의 모델로 처리해 문서를 서버로 보내지 않습니다. AI가 만든 내용은 틀릴 수 있으니 답에 붙은 쪽에서 확인해 주세요.</p>
 
   <h3>PDF를 읽어주는 기능이 있나요?</h3>
   <p>네. PDF와 한글 문서를 소리로 읽어 줍니다. 음성은 한국어에 맞춰져 있어 한글로 된 문서에 알맞습니다.</p>
@@ -443,13 +444,14 @@
     <li>워드로 저장하면 글자만 들어가고 표와 배치는 빠집니다.</li>
     <li>iCloud 동기화는 내 iCloud 저장 공간을 씁니다.</li>
     <li>읽어주기 음성은 한국어에 맞춰져 있습니다.</li>
-    <li>도우미, 강의 요약, 그림 만들기는 Apple Intelligence를 켠 Mac에서 쓸 수 있습니다.</li>
+    <li>도우미, 강의 요약, 그림 만들기는 Apple Intelligence를 켠 Mac·아이폰·아이패드에서 쓸 수 있습니다.</li>
     <li>AI가 만든 내용은 틀릴 수 있습니다. 답에 붙은 쪽에서 확인해 주세요.</li>
-    <li>받아쓰기는 Mac이 지원하는 언어에서 됩니다. 처음 쓰는 언어는 음성 모델을 내려받습니다.</li>
+    <li>받아쓰기는 기기가 지원하는 언어에서 됩니다. 처음 쓰는 언어는 음성 모델을 내려받습니다.</li>
     <li>강의를 녹음하기 전에 강사와 학교의 규칙을 확인해 주세요.</li>
-    <li>앱 잠금은 앱 화면만 가립니다. 파일 자체는 잠그지 않습니다.</li>
+    <li>앱 잠금과 문서·노트 잠그기는 앱 화면만 가립니다. 파일 자체를 잠그거나 암호화하지는 않습니다.</li>
     <li>암호 PDF의 암호는 잊으면 되찾을 수 없습니다.</li>
     <li>한컴오피스가 설치된 Mac에서는 Finder 미리 보기에 한컴오피스의 미리 보기가 나옵니다.</li>
+    <li>유럽연합(EU) 27개국과 중국 본토의 App Store에서는 받을 수 없습니다.</li>
     <li>인터페이스 언어: 한국어, 영어, 일본어, 중국어(간체), 스페인어</li>
   </ul>
   <p class="center" style="margin-top:32px">
@@ -459,7 +461,7 @@
 
 <section id="privacy">
   <h2>개인정보 처리방침</h2>
-  <p>한별뷰어는 사용자의 개인정보를 수집하지 않습니다. 계정을 만들지 않고, 사용 기록이나 기기 정보를 모으지 않으며, 광고나 분석 도구를 넣지 않았습니다. 사용자가 연 문서와 책갈피·메모·단어장, 강의 녹음과 받아쓴 글, 노트는 기기 안 앱 전용 폴더에 저장합니다. 사용자가 iCloud 동기화(Pro)를 켜지 않으면 기기 밖으로 나가지 않고, 켜면 고른 자료만 사용자 자신의 iCloud에 저장되며 개발자는 볼 수 없습니다.</p>
+  <p>한별뷰어는 사용자의 개인정보를 수집하지 않습니다. 계정을 만들지 않고, 사용 기록이나 기기 정보를 모으지 않으며, 광고나 분석 도구를 넣지 않았습니다. 사용자가 연 문서와 책갈피·메모·단어장, 강의 녹음과 받아쓴 글, 노트는 기기 안 앱 전용 폴더에 저장합니다. 사용자가 iCloud 동기화(Pro)를 켜지 않으면 기기 밖으로 나가지 않습니다. 켜면 단어장·메모·노트 같은 기록이 사용자 자신의 iCloud에 저장되고, 문서 파일과 녹음 파일은 따로 켠 경우에만 올라갑니다. 개발자는 볼 수 없습니다.</p>
   <p><a href="privacy.html">개인정보 처리방침 전문 보기 (한국어 · English)</a></p>
 </section>
 </main>
